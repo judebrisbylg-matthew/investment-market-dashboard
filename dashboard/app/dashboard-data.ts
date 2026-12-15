@@ -1,8 +1,8 @@
 // Generated from data/market-data.json. Do not edit by hand.
 export const snapshot = {
-  "businessDate": "2026-11-17",
-  "generatedAt": "2026-11-18T11:43:32+08:00",
-  "asOf": "2026/11/18 06:15 HKT",
+  "businessDate": "2026-12-15",
+  "generatedAt": "2026-12-16T00:02:55+08:00",
+  "asOf": "2026/12/16 06:15 HKT",
   "marketGate": "风险偏高",
   "dataHealth": "绿灯",
   "coverage": 96,
@@ -12,35 +12,35 @@ export const snapshot = {
   "decisionReason": "核心数据已完成本批次核验",
   "lightCounts": {
     "green": 4,
-    "yellow": 6,
-    "red": 2,
+    "yellow": 7,
+    "red": 1,
     "gray": 0
   },
   "daily": {
-    "asOf": "2026/11/18 06:15 HKT",
+    "asOf": "2026/12/16 06:15 HKT",
     "signal": "红灯",
     "action": "防守",
-    "marketJudgement": "今天结论：红灯防守，12/12只基金走弱，先把目标从找机会切到控回撤。",
+    "marketJudgement": "今天结论：红灯防守，4/12只基金走弱，先把目标从找机会切到控回撤。",
     "positionAdvice": "仓位建议：先降高波动仓位，暂停左侧加仓，保留现金等风险回落。",
-    "needAction": "今日动作：先做三件事：1）不加仓；2）检查弱项是否破位；3）只看AI芯片/半导体、冰洗、低空经济/军工能否放量止跌。",
-    "actionReason": "防守原因：10年期美债收益...、实际利率压制风险偏好，弱项扩散时先保护本金。",
-    "riskPoint": "主要风险：普跌后弱修复再下杀；若AI芯片/半导体、冰洗、低空经济/军工缩量反弹，继续防守。",
-    "nextReview": "下次复盘：看AI芯片/半导体、冰洗、低空经济/军工是否放量止跌，通信工程及服务、白色家电是否继续转弱。"
+    "needAction": "今日动作：先做三件事：1）不加仓；2）检查弱项是否破位；3）只看AI芯片/半导体、AI服务器/液冷、PCB/高速铜连接能否放量止跌。",
+    "actionReason": "防守原因：实际利率、估值分位压制风险偏好，弱项扩散时先保护本金。",
+    "riskPoint": "主要风险：普跌后弱修复再下杀；若AI芯片/半导体、AI服务器/液冷、PCB/高速铜连接缩量反弹，继续防守。",
+    "nextReview": "下次复盘：看AI芯片/半导体、AI服务器/液冷、PCB/高速铜连接是否放量止跌，低空经济/军工、消费电子/AI终端是否继续转弱。"
   },
   "freshness": [
     {
       "name": "风控",
-      "date": "11.18",
+      "date": "12.16",
       "width": 86
     },
     {
       "name": "赛道",
-      "date": "11.18",
+      "date": "12.16",
       "width": 100
     },
     {
       "name": "跨市场",
-      "date": "11.17",
+      "date": "12.15",
       "width": 100
     },
     {
@@ -50,7 +50,7 @@ export const snapshot = {
     },
     {
       "name": "持仓",
-      "date": "11.17",
+      "date": "12.15",
       "width": 100
     }
   ],
@@ -60,7 +60,7 @@ export const snapshot = {
       "name": "市场风控",
       "state": "风险偏高",
       "tone": "yellow",
-      "desc": "6项预警"
+      "desc": "7项预警"
     },
     {
       "code": "02",
@@ -103,11 +103,11 @@ export const snapshot = {
 export const risks = [
   [
     "10年期美债收益率",
-    "5.12%（FRED，2026-11-16）",
-    "red",
+    "4.88%（FRED，2026-12-11）",
+    "yellow",
     "4.3% ~ 4.7%",
-    "指标日期 2026-11-16，沿用最近可得数据（滞后2天）",
-    "2026-11-16"
+    "指标日期 2026-12-11，沿用最近可得数据（滞后5天）",
+    "2026-12-11"
   ],
   [
     "北向资金（月度）",
@@ -119,75 +119,75 @@ export const risks = [
   ],
   [
     "美联储动向",
-    "联邦基金有效利率3.88%（FRED，2026-11-16）",
+    "联邦基金有效利率4.14%（FRED，2026-12-11）",
     "green",
     "维持利率不变，释放降息预期",
-    "指标日期 2026-11-16，沿用最近可得数据（滞后2天）",
-    "2026-11-16"
+    "指标日期 2026-12-11，沿用最近可得数据（滞后5天）",
+    "2026-12-11"
   ],
   [
     "美元指数",
-    "DXY约103.62（东方财富美元指数口径，2026年11月17日）",
+    "DXY约105.90（东方财富美元指数口径，2026年12月15日）",
     "yellow",
     "DXY < 103",
-    "指标日期 2026-11-17，沿用最近可得数据（滞后1天）",
-    "2026-11-17"
+    "指标日期 2026-12-15，沿用最近可得数据（滞后1天）",
+    "2026-12-15"
   ],
   [
     "实际利率",
-    "10年期TIPS实际利率2.92%（FRED，2026-11-16）",
+    "10年期TIPS实际利率2.79%（FRED，2026-12-11）",
     "red",
     "10Y TIPS < 2.2%",
-    "指标日期 2026-11-16，沿用最近可得数据（滞后2天）",
-    "2026-11-16"
+    "指标日期 2026-12-11，沿用最近可得数据（滞后5天）",
+    "2026-12-11"
   ],
   [
     "信用利差",
-    "美国高收益债OAS 3.34%（FRED，2026-11-16）",
-    "green",
+    "美国高收益债OAS 3.80%（FRED，2026-12-11）",
+    "yellow",
     "高收益OAS < 3.5%",
-    "指标日期 2026-11-16，沿用最近可得数据（滞后2天）",
-    "2026-11-16"
+    "指标日期 2026-12-11，沿用最近可得数据（滞后5天）",
+    "2026-12-11"
   ],
   [
     "VIX",
-    "VIX 22.91（FRED，2026-11-16）",
+    "VIX 24.61（FRED，2026-12-14）",
     "yellow",
     "< 18",
-    "指标日期 2026-11-16，沿用最近可得数据（滞后2天）",
-    "2026-11-16"
+    "指标日期 2026-12-14，沿用最近可得数据（滞后2天）",
+    "2026-12-14"
   ],
   [
     "全球流动性",
-    "美联储总资产6.759万亿美元，周变动10.7亿美元（FRED，2026-11-11）",
+    "美联储总资产6.743万亿美元，周变动5.3亿美元（FRED，2026-12-09）",
     "green",
     "主要央行流动性企稳/扩张",
-    "指标日期 2026-11-11，沿用最近可得数据（滞后7天）",
-    "2026-11-11"
+    "指标日期 2026-12-09，沿用最近可得数据（滞后7天）",
+    "2026-12-09"
   ],
   [
     "A股成交额",
-    "沪深两市成交约0.79万亿元（东方财富指数口径，2026年11月17日）",
-    "yellow",
+    "沪深两市成交约1.35万亿元（东方财富指数口径，2026年12月15日）",
+    "green",
     ">1.0万亿",
-    "指标日期 2026-11-17，沿用最近可得数据（滞后1天）",
-    "2026-11-17"
+    "指标日期 2026-12-15，沿用最近可得数据（滞后1天）",
+    "2026-12-15"
   ],
   [
     "港股成交额",
-    "恒生指数成分成交约833亿港元（非港股全市场口径，2026年11月17日）",
+    "恒生指数成分成交约1658亿港元（非港股全市场口径，2026年12月15日）",
     "yellow",
     ">1500亿港元",
-    "指标日期 2026-11-17，沿用最近可得数据（滞后1天）",
-    "2026-11-17"
+    "指标日期 2026-12-15，沿用最近可得数据（滞后1天）",
+    "2026-12-15"
   ],
   [
     "行业轮动强弱",
-    "A股前3赛道：AI芯片/半导体、冰洗、低空经济/军工；平均研究分75.3",
+    "A股前3赛道：AI芯片/半导体、AI服务器/液冷、PCB/高速铜连接；平均研究分81.7",
     "green",
     "主线清晰且扩散",
-    "指标日期 2026-11-18，今日可用",
-    "2026-11-18"
+    "指标日期 2026-12-16，今日可用",
+    "2026-12-16"
   ],
   [
     "估值分位",
@@ -202,10 +202,10 @@ export const risks = [
 export const sectors = [
   {
     "name": "AI芯片/半导体",
-    "score": 80,
-    "trend": 21,
+    "score": 84,
+    "trend": 24,
     "flow": 24,
-    "fundamental": 23,
+    "fundamental": 24,
     "hf": 10,
     "value": 2,
     "research": "green",
@@ -215,13 +215,55 @@ export const sectors = [
     "proxy": "五因子为公开字段透明代理，并非真实资金流或PE。"
   },
   {
-    "name": "冰洗",
+    "name": "AI服务器/液冷",
+    "score": 64,
+    "trend": 19,
+    "flow": 20,
+    "fundamental": 20,
+    "hf": 1,
+    "value": 4,
+    "research": "yellow",
+    "execute": "yellow",
+    "risk": "服务器订单、液冷招标、云厂Capex、电力配套",
+    "operation": "建议加仓",
+    "proxy": "五因子为公开字段透明代理，并非真实资金流或PE。"
+  },
+  {
+    "name": "PCB/高速铜连接",
     "score": 58,
     "trend": 18,
-    "flow": 18,
+    "flow": 19,
     "fundamental": 18,
     "hf": 0,
+    "value": 3,
+    "research": "yellow",
+    "execute": "yellow",
+    "risk": "交换机订单、PCB毛利率、高速铜连接订单、服务器出货",
+    "operation": "继续观察",
+    "proxy": "五因子为公开字段透明代理，并非真实资金流或PE。"
+  },
+  {
+    "name": "光模块/CPO",
+    "score": 60,
+    "trend": 18,
+    "flow": 19,
+    "fundamental": 18,
+    "hf": 1,
     "value": 4,
+    "research": "yellow",
+    "execute": "yellow",
+    "risk": "800G/1.6T订单、云厂资本开支、光模块毛利率",
+    "operation": "继续观察",
+    "proxy": "五因子为公开字段透明代理，并非真实资金流或PE。"
+  },
+  {
+    "name": "先进封装",
+    "score": 69,
+    "trend": 18,
+    "flow": 20,
+    "fundamental": 19,
+    "hf": 6,
+    "value": 6,
     "research": "yellow",
     "execute": "yellow",
     "risk": "板块涨跌、上涨家数占比、主力净流入、成交活跃度、新闻催化",
@@ -243,72 +285,30 @@ export const sectors = [
     "proxy": "五因子为公开字段透明代理，并非真实资金流或PE。"
   },
   {
-    "name": "AI服务器/液冷",
-    "score": 56,
-    "trend": 17,
-    "flow": 17,
-    "fundamental": 17,
-    "hf": 1,
-    "value": 4,
-    "research": "yellow",
-    "execute": "yellow",
-    "risk": "服务器订单、液冷招标、云厂Capex、电力配套",
-    "operation": "继续观察",
-    "proxy": "五因子为公开字段透明代理，并非真实资金流或PE。"
-  },
-  {
-    "name": "光模块/CPO",
-    "score": 56,
-    "trend": 17,
-    "flow": 17,
-    "fundamental": 17,
-    "hf": 1,
-    "value": 4,
-    "research": "yellow",
-    "execute": "yellow",
-    "risk": "800G/1.6T订单、云厂资本开支、光模块毛利率",
-    "operation": "继续观察",
-    "proxy": "五因子为公开字段透明代理，并非真实资金流或PE。"
-  },
-  {
-    "name": "通信工程及服务",
-    "score": 55,
-    "trend": 17,
-    "flow": 17,
-    "fundamental": 17,
-    "hf": 0,
-    "value": 4,
-    "research": "yellow",
-    "execute": "yellow",
-    "risk": "板块涨跌、上涨家数占比、主力净流入、成交活跃度、新闻催化",
-    "operation": "继续观察",
-    "proxy": "五因子为公开字段透明代理，并非真实资金流或PE。"
-  },
-  {
-    "name": "白色家电",
-    "score": 54,
+    "name": "消费电子/AI终端",
+    "score": 66,
     "trend": 16,
-    "flow": 16,
-    "fundamental": 16,
-    "hf": 0,
-    "value": 6,
-    "research": "red",
-    "execute": "red",
-    "risk": "板块涨跌、上涨家数占比、主力净流入、成交活跃度、新闻催化",
+    "flow": 19,
+    "fundamental": 18,
+    "hf": 8,
+    "value": 5,
+    "research": "yellow",
+    "execute": "yellow",
+    "risk": "AI手机/眼镜销量、苹果链订单、端侧AI渗透率",
     "operation": "继续观察",
     "proxy": "五因子为公开字段透明代理，并非真实资金流或PE。"
   },
   {
-    "name": "厨房小家电",
-    "score": 54,
+    "name": "券商/金融科技",
+    "score": 64,
     "trend": 16,
-    "flow": 16,
-    "fundamental": 16,
-    "hf": 0,
+    "flow": 18,
+    "fundamental": 17,
+    "hf": 7,
     "value": 6,
-    "research": "red",
-    "execute": "red",
-    "risk": "板块涨跌、上涨家数占比、主力净流入、成交活跃度、新闻催化",
+    "research": "yellow",
+    "execute": "yellow",
+    "risk": "A股成交额、两融余额、券商政策、指数放量",
     "operation": "观察等待",
     "proxy": "五因子为公开字段透明代理，并非真实资金流或PE。"
   },
@@ -327,16 +327,16 @@ export const sectors = [
     "proxy": "五因子为公开字段透明代理，并非真实资金流或PE。"
   },
   {
-    "name": "消费电子/AI终端",
-    "score": 66,
+    "name": "高带宽内存",
+    "score": 54,
     "trend": 16,
-    "flow": 18,
-    "fundamental": 18,
-    "hf": 9,
-    "value": 5,
-    "research": "yellow",
-    "execute": "yellow",
-    "risk": "AI手机/眼镜销量、苹果链订单、端侧AI渗透率",
+    "flow": 16,
+    "fundamental": 16,
+    "hf": 0,
+    "value": 6,
+    "research": "red",
+    "execute": "red",
+    "risk": "板块涨跌、上涨家数占比、主力净流入、成交活跃度、新闻催化",
     "operation": "观察等待",
     "proxy": "五因子为公开字段透明代理，并非真实资金流或PE。"
   }
@@ -344,49 +344,49 @@ export const sectors = [
 
 export const events = [
   {
-    "title": "美联储政策与利率预期再受关注，市场等待官员表态和收益率确认",
-    "priority": 7,
-    "direction": 1,
-    "confidence": "中高",
-    "source": "美国财经电视台",
-    "date": "2026/11/17",
-    "watch": "美联储官员讲话、10年期美债收益率、实际利率、美元指数、黄金和纳指表现"
-  },
-  {
-    "title": "中东与地缘风险仍在扰动市场，原油、黄金和风险偏好需要重点跟踪",
-    "priority": 6,
-    "direction": 0,
-    "confidence": "中高",
-    "source": "美国财经电视台",
-    "date": "2026/11/17",
-    "watch": "中东局势、原油运输、布伦特油价、黄金价格、美元指数和军工板块表现"
-  },
-  {
-    "title": "油价与能源供给变量继续影响通胀预期，资源品和风险偏好需同步观察",
-    "priority": 6,
-    "direction": 1,
-    "confidence": "中高",
-    "source": "公开新闻聚合源",
-    "date": "2026/11/18",
-    "watch": "布伦特油价、美国原油库存、产油国政策、通胀预期、航空和化工板块"
-  },
-  {
     "title": "中国资产仍受政策、盈利和资金流共同影响，科技制造方向更值得跟踪",
-    "priority": 5,
+    "priority": 6,
     "direction": 0,
     "confidence": "中高",
-    "source": "公开新闻聚合源",
-    "date": "2026/11/18",
+    "source": "美国财经电视台",
+    "date": "2026/12/15",
     "watch": "A股成交额、港股成交额、南向资金、人民币汇率、政策表态和科技制造板块"
   },
   {
     "title": "人工智能和半导体仍是市场主线，但高估值与拥挤交易需要财报验证",
+    "priority": 6,
+    "direction": 1,
+    "confidence": "中高",
+    "source": "公开新闻聚合源",
+    "date": "2026/12/15",
+    "watch": "费半指数、英伟达链条、云厂资本开支、芯片订单、毛利率和成交额"
+  },
+  {
+    "title": "油价与能源供给变量继续影响通胀预期，资源品和风险偏好需同步观察",
     "priority": 5,
     "direction": 1,
     "confidence": "中高",
     "source": "公开新闻聚合源",
-    "date": "2026/11/18",
-    "watch": "费半指数、英伟达链条、云厂资本开支、芯片订单、毛利率和成交额"
+    "date": "2026/12/15",
+    "watch": "布伦特油价、美国原油库存、产油国政策、通胀预期、航空和化工板块"
+  },
+  {
+    "title": "美联储政策与利率预期再受关注，市场等待官员表态和收益率确认",
+    "priority": 5,
+    "direction": 0,
+    "confidence": "中高",
+    "source": "公开新闻聚合源",
+    "date": "2026/12/15",
+    "watch": "美联储官员讲话、10年期美债收益率、实际利率、美元指数、黄金和纳指表现"
+  },
+  {
+    "title": "中东与地缘风险仍在扰动市场，原油、黄金和风险偏好需要重点跟踪",
+    "priority": 4,
+    "direction": 0,
+    "confidence": "中高",
+    "source": "美国财经电视台",
+    "date": "2026/12/15",
+    "watch": "中东局势、原油运输、布伦特油价、黄金价格、美元指数和军工板块表现"
   },
   {
     "title": "贸易和关税变量继续影响制造业利润，订单、成本和供应链风险需跟踪",
@@ -455,7 +455,7 @@ export const evidence = {
       "style": "价值投资/保险现金流/长期配置",
       "focus": "现金和短债、Apple、American Express、Bank of America、Coca-Cola、Chevron、Alphabet、Delta",
       "meaning": "偏防守；高估值阶段不要追涨。",
-      "detail": "复核至2026/11/18：未发现巴菲特发布改变框架的新公开观点；继续把高现金、少数确定性资产和安全边际作为估值纪律校验，不把它当作短线交易信号。",
+      "detail": "复核至2026/12/16：未发现巴菲特发布改变框架的新公开观点；继续把高现金、少数确定性资产和安全边际作为估值纪律校验，不把它当作短线交易信号。",
       "sourceStatus": "公开资料复核；若无新公开信/访谈/13F，则不强行编写新观点"
     },
     {
@@ -465,7 +465,7 @@ export const evidence = {
       "style": "中国/亚洲成长价值/产业研究",
       "focus": "中国资产、创新药、消费、互联网平台、先进制造",
       "meaning": "作为中国成长价值和产业研究坐标，重点看盈利兑现。",
-      "detail": "复核至2026/11/18：未发现张磊或高瓴新增可验证公开框架；继续作为中国成长价值和产业研究坐标，重点看创新药、先进制造和互联网平台盈利兑现。",
+      "detail": "复核至2026/12/16：未发现张磊或高瓴新增可验证公开框架；继续作为中国成长价值和产业研究坐标，重点看创新药、先进制造和互联网平台盈利兑现。",
       "sourceStatus": "公开资料复核；若无新公开信/访谈/13F，则不强行编写新观点"
     },
     {
@@ -475,7 +475,7 @@ export const evidence = {
       "style": "信用周期/风险控制/逆向投资",
       "focus": "Oaktree 信用资产、困境/高收益债",
       "meaning": "偏谨慎；检查AI与成长资产是否过热。",
-      "detail": "复核至2026/11/18：Oaktree官网近期有内容更新迹象，但未确认出现改变投资框架的新Marks观点；继续用风险补偿、信用周期和过热资产纪律校验AI与成长交易。",
+      "detail": "复核至2026/12/16：Oaktree官网近期有内容更新迹象，但未确认出现改变投资框架的新Marks观点；继续用风险补偿、信用周期和过热资产纪律校验AI与成长交易。",
       "sourceStatus": "公开资料复核；若无新公开信/访谈/13F，则不强行编写新观点"
     },
     {
@@ -485,7 +485,7 @@ export const evidence = {
       "style": "全球宏观/债务周期/风险平价",
       "focus": "黄金、全球分散配置、部分中国资产",
       "meaning": "偏防守与分散，关注债务和货币周期。",
-      "detail": "复核至2026/11/18：未发现Dalio新增高可信公开观点改变配置框架；继续用债务周期、黄金、非美元资产和分散化原则校验宏观风险。",
+      "detail": "复核至2026/12/16：未发现Dalio新增高可信公开观点改变配置框架；继续用债务周期、黄金、非美元资产和分散化原则校验宏观风险。",
       "sourceStatus": "公开资料复核；若无新公开信/访谈/13F，则不强行编写新观点"
     },
     {
@@ -495,7 +495,7 @@ export const evidence = {
       "style": "集中持仓/主动投资/优质公司",
       "focus": "Microsoft、平台科技、消费服务龙头",
       "meaning": "选择性偏多，但估值必须合理。",
-      "detail": "复核至2026/11/18：未确认Ackman新增改变框架的公开观点；继续偏向少数高质量现金流龙头和可解释的资本配置，回避无法由现金流支撑的高估资产。",
+      "detail": "复核至2026/12/16：未确认Ackman新增改变框架的公开观点；继续偏向少数高质量现金流龙头和可解释的资本配置，回避无法由现金流支撑的高估资产。",
       "sourceStatus": "公开资料复核；若无新公开信/访谈/13F，则不强行编写新观点"
     },
     {
@@ -505,7 +505,7 @@ export const evidence = {
       "style": "宏观交易/机会主义/风险资产节奏",
       "focus": "Amazon、Uber、Micron、TSMC、Sandisk",
       "meaning": "偏进攻，但只适合观察高弹性资产的交易节奏。",
-      "detail": "复核至2026/11/18：未发现Tepper新增可靠公开观点；继续把他作为高弹性风险资产节奏参考，重点看AI硬件、平台消费和宏观风险偏好。",
+      "detail": "复核至2026/12/16：未发现Tepper新增可靠公开观点；继续把他作为高弹性风险资产节奏参考，重点看AI硬件、平台消费和宏观风险偏好。",
       "sourceStatus": "公开资料复核；若无新公开信/访谈/13F，则不强行编写新观点"
     },
     {
@@ -515,7 +515,7 @@ export const evidence = {
       "style": "多策略/市场结构/流动性",
       "focus": "多策略、股票/信用/利率/商品/量化交易",
       "meaning": "用于观察流动性、波动率和市场结构，不作方向性跟单。",
-      "detail": "复核至2026/11/18：未发现Griffin新增高确信公开观点改变框架；继续把Citadel作为流动性、波动率和市场结构观察样本。",
+      "detail": "复核至2026/12/16：未发现Griffin新增高确信公开观点改变框架；继续把Citadel作为流动性、波动率和市场结构观察样本。",
       "sourceStatus": "公开资料复核；若无新公开信/访谈/13F，则不强行编写新观点"
     },
     {
@@ -525,7 +525,7 @@ export const evidence = {
       "style": "长期集中持股/高壁垒公司/激进治理",
       "focus": "Alphabet、Visa、S&P Global、Moody's、GE Aerospace、Airbus、Safran",
       "meaning": "长期偏多高壁垒企业，不支持无差别追涨。",
-      "detail": "复核至2026/11/18：未发现Hohn新增公开框架变化；继续沿用高壁垒平台、支付网络、评级和航空航天资产也必须服从估值纪律的结论。",
+      "detail": "复核至2026/12/16：未发现Hohn新增公开框架变化；继续沿用高壁垒平台、支付网络、评级和航空航天资产也必须服从估值纪律的结论。",
       "sourceStatus": "公开资料复核；若无新公开信/访谈/13F，则不强行编写新观点"
     },
     {
@@ -535,7 +535,7 @@ export const evidence = {
       "style": "颠覆式创新/高波动成长",
       "focus": "SpaceX、Tesla、ARKK/ARKQ/ARKX、私募创新敞口",
       "meaning": "作为高波动成长和创新资产情绪指标，不作组合模板。",
-      "detail": "复核至2026/11/18：ARK属于高频交易动作源，6/16之后仍需持续跟踪其每日交易披露；当前不能写成“无更新”，应把ARK作为高波动成长和创新资产情绪指标，而不是组合模板。",
+      "detail": "复核至2026/12/16：ARK属于高频交易动作源，6/16之后仍需持续跟踪其每日交易披露；当前不能写成“无更新”，应把ARK作为高波动成长和创新资产情绪指标，而不是组合模板。",
       "sourceStatus": "公开资料复核；若无新公开信/访谈/13F，则不强行编写新观点"
     },
     {
@@ -545,7 +545,7 @@ export const evidence = {
       "style": "顶级宏观交易/集中押注/风险控制",
       "focus": "Nuvation Bio、Caris Life Sciences、Olema Pharmaceuticals 等",
       "meaning": "长期认可AI，短期反对拥挤追高。",
-      "detail": "复核至2026/11/18：未发现Druckenmiller新增高可信公开观点；继续沿用承认AI长期逻辑但不在短线拥挤时硬追、重视非共识机会和风险控制的框架。",
+      "detail": "复核至2026/12/16：未发现Druckenmiller新增高可信公开观点；继续沿用承认AI长期逻辑但不在短线拥挤时硬追、重视非共识机会和风险控制的框架。",
       "sourceStatus": "公开资料复核；若无新公开信/访谈/13F，则不强行编写新观点"
     }
   ],
@@ -557,7 +557,7 @@ export const evidence = {
       "style": "价值投资/保险现金流/长期配置",
       "focus": "现金和短债、Apple、American Express、Bank of America、Coca-Cola、Chevron、Alphabet、Delta",
       "meaning": "偏防守；高估值阶段不要追涨。",
-      "detail": "复核至2026/11/18：未发现巴菲特发布改变框架的新公开观点；继续把高现金、少数确定性资产和安全边际作为估值纪律校验，不把它当作短线交易信号。",
+      "detail": "复核至2026/12/16：未发现巴菲特发布改变框架的新公开观点；继续把高现金、少数确定性资产和安全边际作为估值纪律校验，不把它当作短线交易信号。",
       "sourceStatus": "公开资料复核；若无新公开信/访谈/13F，则不强行编写新观点"
     },
     {
@@ -567,7 +567,7 @@ export const evidence = {
       "style": "信用周期/风险控制/逆向投资",
       "focus": "Oaktree 信用资产、困境/高收益债",
       "meaning": "偏谨慎；检查AI与成长资产是否过热。",
-      "detail": "复核至2026/11/18：Oaktree官网近期有内容更新迹象，但未确认出现改变投资框架的新Marks观点；继续用风险补偿、信用周期和过热资产纪律校验AI与成长交易。",
+      "detail": "复核至2026/12/16：Oaktree官网近期有内容更新迹象，但未确认出现改变投资框架的新Marks观点；继续用风险补偿、信用周期和过热资产纪律校验AI与成长交易。",
       "sourceStatus": "公开资料复核；若无新公开信/访谈/13F，则不强行编写新观点"
     },
     {
@@ -577,7 +577,7 @@ export const evidence = {
       "style": "全球宏观/债务周期/风险平价",
       "focus": "黄金、全球分散配置、部分中国资产",
       "meaning": "偏防守与分散，关注债务和货币周期。",
-      "detail": "复核至2026/11/18：未发现Dalio新增高可信公开观点改变配置框架；继续用债务周期、黄金、非美元资产和分散化原则校验宏观风险。",
+      "detail": "复核至2026/12/16：未发现Dalio新增高可信公开观点改变配置框架；继续用债务周期、黄金、非美元资产和分散化原则校验宏观风险。",
       "sourceStatus": "公开资料复核；若无新公开信/访谈/13F，则不强行编写新观点"
     },
     {
@@ -587,7 +587,7 @@ export const evidence = {
       "style": "集中持仓/主动投资/优质公司",
       "focus": "Microsoft、平台科技、消费服务龙头",
       "meaning": "选择性偏多，但估值必须合理。",
-      "detail": "复核至2026/11/18：未确认Ackman新增改变框架的公开观点；继续偏向少数高质量现金流龙头和可解释的资本配置，回避无法由现金流支撑的高估资产。",
+      "detail": "复核至2026/12/16：未确认Ackman新增改变框架的公开观点；继续偏向少数高质量现金流龙头和可解释的资本配置，回避无法由现金流支撑的高估资产。",
       "sourceStatus": "公开资料复核；若无新公开信/访谈/13F，则不强行编写新观点"
     },
     {
@@ -597,7 +597,7 @@ export const evidence = {
       "style": "宏观交易/机会主义/风险资产节奏",
       "focus": "Amazon、Uber、Micron、TSMC、Sandisk",
       "meaning": "偏进攻，但只适合观察高弹性资产的交易节奏。",
-      "detail": "复核至2026/11/18：未发现Tepper新增可靠公开观点；继续把他作为高弹性风险资产节奏参考，重点看AI硬件、平台消费和宏观风险偏好。",
+      "detail": "复核至2026/12/16：未发现Tepper新增可靠公开观点；继续把他作为高弹性风险资产节奏参考，重点看AI硬件、平台消费和宏观风险偏好。",
       "sourceStatus": "公开资料复核；若无新公开信/访谈/13F，则不强行编写新观点"
     },
     {
@@ -607,7 +607,7 @@ export const evidence = {
       "style": "长期集中持股/高壁垒公司/激进治理",
       "focus": "Alphabet、Visa、S&P Global、Moody's、GE Aerospace、Airbus、Safran",
       "meaning": "长期偏多高壁垒企业，不支持无差别追涨。",
-      "detail": "复核至2026/11/18：未发现Hohn新增公开框架变化；继续沿用高壁垒平台、支付网络、评级和航空航天资产也必须服从估值纪律的结论。",
+      "detail": "复核至2026/12/16：未发现Hohn新增公开框架变化；继续沿用高壁垒平台、支付网络、评级和航空航天资产也必须服从估值纪律的结论。",
       "sourceStatus": "公开资料复核；若无新公开信/访谈/13F，则不强行编写新观点"
     },
     {
@@ -617,7 +617,7 @@ export const evidence = {
       "style": "顶级宏观交易/集中押注/风险控制",
       "focus": "Nuvation Bio、Caris Life Sciences、Olema Pharmaceuticals 等",
       "meaning": "长期认可AI，短期反对拥挤追高。",
-      "detail": "复核至2026/11/18：未发现Druckenmiller新增高可信公开观点；继续沿用承认AI长期逻辑但不在短线拥挤时硬追、重视非共识机会和风险控制的框架。",
+      "detail": "复核至2026/12/16：未发现Druckenmiller新增高可信公开观点；继续沿用承认AI长期逻辑但不在短线拥挤时硬追、重视非共识机会和风险控制的框架。",
       "sourceStatus": "公开资料复核；若无新公开信/访谈/13F，则不强行编写新观点"
     }
   ],
@@ -629,7 +629,7 @@ export const evidence = {
       "style": "颠覆式创新/高波动成长",
       "focus": "SpaceX、Tesla、ARKK/ARKQ/ARKX、私募创新敞口",
       "meaning": "作为高波动成长和创新资产情绪指标，不作组合模板。",
-      "detail": "复核至2026/11/18：ARK属于高频交易动作源，6/16之后仍需持续跟踪其每日交易披露；当前不能写成“无更新”，应把ARK作为高波动成长和创新资产情绪指标，而不是组合模板。",
+      "detail": "复核至2026/12/16：ARK属于高频交易动作源，6/16之后仍需持续跟踪其每日交易披露；当前不能写成“无更新”，应把ARK作为高波动成长和创新资产情绪指标，而不是组合模板。",
       "sourceStatus": "公开资料复核；若无新公开信/访谈/13F，则不强行编写新观点"
     }
   ],
@@ -644,24 +644,24 @@ export const stocks = [
     "signal": "red",
     "direction": "转弱",
     "watch": "能否放量站回20日线并连续2日强于沪深300",
-    "latestPrice": 34.09,
-    "day": -2.15,
-    "fiveDay": -13.43,
-    "marketDate": "2026-11-17",
+    "latestPrice": 34.68,
+    "day": -0.12,
+    "fiveDay": -4.15,
+    "marketDate": "2026-12-15",
     "risk": "高"
   },
   {
     "code": "002555",
     "name": "三七互娱",
     "sector": "游戏传媒/AI应用",
-    "signal": "red",
-    "direction": "转弱",
+    "signal": "green",
+    "direction": "中性偏强",
     "watch": "游戏ETF与个股是否同步放量、连续强于沪深300",
-    "latestPrice": 14.97,
-    "day": -0.66,
-    "fiveDay": -7.76,
-    "marketDate": "2026-11-17",
-    "risk": "高"
+    "latestPrice": 14.41,
+    "day": -2.9,
+    "fiveDay": 0.21,
+    "marketDate": "2026-12-15",
+    "risk": "中低"
   }
 ] as const;
 
@@ -670,138 +670,138 @@ export const funds = [
     "code": "012733",
     "name": "易方达中证人工智能主题ETF联接A",
     "sector": "AI/半导体",
-    "day": -1.49,
-    "week": -5.81,
+    "day": 0.57,
+    "week": -1.63,
     "risk": "高",
     "decision": "观察等待",
-    "direction": "AI/半导体信号不够强，维持观察。 净值日期 2026-11-17，沿用最近可得数据（滞后1天）；数据源：东方财富基金历史净值API。",
-    "date": "2026-11-17"
+    "direction": "AI/半导体信号不够强，维持观察。 净值日期 2026-12-15，沿用最近可得数据（滞后1天）；数据源：东方财富基金历史净值API。",
+    "date": "2026-12-15"
   },
   {
     "code": "100055",
     "name": "富国全球科技互联网股票(QDII)A",
     "sector": "全球科技互联网",
-    "day": -3.45,
-    "week": -2.57,
+    "day": -0.13,
+    "week": 0.75,
     "risk": "中高",
-    "decision": "暂不加仓",
-    "direction": "全球科技互联网短线承压明显，等待企稳和成交确认。 净值日期 2026-11-16，沿用最近可得数据（滞后2天）；数据源：东方财富基金历史净值API。",
-    "date": "2026-11-16"
+    "decision": "观察等待",
+    "direction": "全球科技互联网信号不够强，维持观察。 净值日期 2026-12-14，沿用最近可得数据（滞后2天）；数据源：东方财富基金历史净值API。",
+    "date": "2026-12-14"
   },
   {
     "code": "006751",
     "name": "富国互联科技股票A",
     "sector": "AI/互联网",
-    "day": -1.6,
-    "week": -8.81,
+    "day": 0.92,
+    "week": -0.69,
     "risk": "中高",
-    "decision": "暂不加仓",
-    "direction": "AI/互联网短线承压明显，等待企稳和成交确认。 净值日期 2026-11-17，沿用最近可得数据（滞后1天）；数据源：东方财富基金历史净值API。",
-    "date": "2026-11-17"
+    "decision": "观察等待",
+    "direction": "AI/互联网信号不够强，维持观察。 净值日期 2026-12-15，沿用最近可得数据（滞后1天）；数据源：东方财富基金历史净值API。",
+    "date": "2026-12-15"
   },
   {
     "code": "014344",
     "name": "鹏华中证500指数增强A",
     "sector": "A股宽基",
-    "day": -0.35,
-    "week": -5.03,
+    "day": 0.83,
+    "week": 0.8,
     "risk": "中",
-    "decision": "观察等待",
-    "direction": "A股宽基信号不够强，维持观察。 净值日期 2026-11-17，沿用最近可得数据（滞后1天）；数据源：东方财富基金历史净值API。",
-    "date": "2026-11-17"
+    "decision": "继续观察",
+    "direction": "A股宽基短线修复，但仍需要验证趋势延续。 净值日期 2026-12-15，沿用最近可得数据（滞后1天）；数据源：东方财富基金历史净值API。",
+    "date": "2026-12-15"
   },
   {
     "code": "007818",
     "name": "国泰中证全指通信设备ETF联接C",
     "sector": "通信/设备",
-    "day": -2.06,
-    "week": -10.88,
+    "day": 0.68,
+    "week": -0.8,
     "risk": "高",
-    "decision": "暂不加仓",
-    "direction": "通信/设备短线承压明显，等待企稳和成交确认。 净值日期 2026-11-17，沿用最近可得数据（滞后1天）；数据源：东方财富基金历史净值API。",
-    "date": "2026-11-17"
+    "decision": "观察等待",
+    "direction": "通信/设备信号不够强，维持观察。 净值日期 2026-12-15，沿用最近可得数据（滞后1天）；数据源：东方财富基金历史净值API。",
+    "date": "2026-12-15"
   },
   {
     "code": "013180",
     "name": "广发国证新能源车电池ETF联接C",
     "sector": "新能源车/电池",
-    "day": -0.32,
-    "week": -5.96,
+    "day": 0.18,
+    "week": 2.01,
     "risk": "中",
-    "decision": "观察等待",
-    "direction": "新能源车/电池信号不够强，维持观察。 净值日期 2026-11-17，沿用最近可得数据（滞后1天）；数据源：东方财富基金历史净值API。",
-    "date": "2026-11-17"
+    "decision": "继续观察",
+    "direction": "新能源车/电池短线修复，但仍需要验证趋势延续。 净值日期 2026-12-15，沿用最近可得数据（滞后1天）；数据源：东方财富基金历史净值API。",
+    "date": "2026-12-15"
   },
   {
     "code": "004432",
     "name": "南方有色金属ETF联接A",
     "sector": "有色金属",
-    "day": -0.01,
-    "week": -7.88,
+    "day": -0.22,
+    "week": -0.92,
     "risk": "中高",
     "decision": "观察等待",
-    "direction": "有色金属信号不够强，维持观察。 净值日期 2026-11-17，沿用最近可得数据（滞后1天）；数据源：东方财富基金历史净值API。",
-    "date": "2026-11-17"
+    "direction": "有色金属信号不够强，维持观察。 净值日期 2026-12-15，沿用最近可得数据（滞后1天）；数据源：东方财富基金历史净值API。",
+    "date": "2026-12-15"
   },
   {
     "code": "519704",
     "name": "交银先进制造混合A",
     "sector": "先进制造",
-    "day": -0.24,
-    "week": -2.45,
+    "day": 0.8,
+    "week": 1.67,
     "risk": "中",
-    "decision": "观察等待",
-    "direction": "先进制造信号不够强，维持观察。 净值日期 2026-11-17，沿用最近可得数据（滞后1天）；数据源：东方财富基金历史净值API。",
-    "date": "2026-11-17"
+    "decision": "继续观察",
+    "direction": "先进制造短线修复，但仍需要验证趋势延续。 净值日期 2026-12-15，沿用最近可得数据（滞后1天）；数据源：东方财富基金历史净值API。",
+    "date": "2026-12-15"
   },
   {
     "code": "018125",
     "name": "永赢先进制造智选混合发起C",
     "sector": "先进制造",
-    "day": -5.93,
-    "week": -13.91,
+    "day": 2.59,
+    "week": 6.04,
     "risk": "高",
-    "decision": "暂不加仓",
-    "direction": "先进制造短线承压明显，等待企稳和成交确认。 净值日期 2026-11-17，沿用最近可得数据（滞后1天）；数据源：东方财富基金历史净值API。",
-    "date": "2026-11-17"
+    "decision": "继续观察",
+    "direction": "先进制造短线修复，但仍需要验证趋势延续。 净值日期 2026-12-15，沿用最近可得数据（滞后1天）；数据源：东方财富基金历史净值API。",
+    "date": "2026-12-15"
   },
   {
     "code": "011103",
     "name": "天弘中证光伏产业指数C",
     "sector": "光伏产业",
-    "day": -1.51,
-    "week": -9.14,
+    "day": -0.57,
+    "week": 0.07,
     "risk": "高",
-    "decision": "暂不加仓",
-    "direction": "光伏产业短线承压明显，等待企稳和成交确认。 净值日期 2026-11-17，沿用最近可得数据（滞后1天）；数据源：东方财富基金历史净值API。",
-    "date": "2026-11-17"
+    "decision": "观察等待",
+    "direction": "光伏产业信号不够强，维持观察。 净值日期 2026-12-15，沿用最近可得数据（滞后1天）；数据源：东方财富基金历史净值API。",
+    "date": "2026-12-15"
   },
   {
     "code": "025856",
     "name": "华夏中证电网设备主题ETF发起式联接A",
     "sector": "电网设备",
-    "day": -0.43,
-    "week": -4.46,
+    "day": -0.49,
+    "week": 1.49,
     "risk": "中高",
     "decision": "观察等待",
-    "direction": "电网设备信号不够强，维持观察。 净值日期 2026-11-17，沿用最近可得数据（滞后1天）；数据源：东方财富基金历史净值API。",
-    "date": "2026-11-17"
+    "direction": "电网设备信号不够强，维持观察。 净值日期 2026-12-15，沿用最近可得数据（滞后1天）；数据源：东方财富基金历史净值API。",
+    "date": "2026-12-15"
   },
   {
     "code": "018896",
     "name": "易方达消费电子ETF联接A",
     "sector": "消费电子",
-    "day": -0.73,
-    "week": -7.08,
+    "day": 0.55,
+    "week": -2.59,
     "risk": "中高",
     "decision": "观察等待",
-    "direction": "消费电子信号不够强，维持观察。 净值日期 2026-11-17，沿用最近可得数据（滞后1天）；数据源：东方财富基金历史净值API。",
-    "date": "2026-11-17"
+    "direction": "消费电子信号不够强，维持观察。 净值日期 2026-12-15，沿用最近可得数据（滞后1天）；数据源：东方财富基金历史净值API。",
+    "date": "2026-12-15"
   }
 ] as const;
 
 export const opportunityRadar: { businessDate: string; marketGate: string; dataHealth: string; coverage: number; fieldCompleteness: number; decisionStatus: string; decisionReason: string; executionStatus: string; executionBoundary: string; industries: Array<{ name: string; score: number | string; tier: string; operation: string; marketDate: string; nextSignal: string; sourceStatus?: string }>; funds: Array<{ code: string; name: string; theme: string; latestNav: number | string; day: number | string; navDate: string; decision: string }> } = {
-  "businessDate": "2026-11-17",
+  "businessDate": "2026-12-15",
   "marketGate": "风险偏高",
   "dataHealth": "绿灯",
   "coverage": 0.9643,
@@ -813,93 +813,93 @@ export const opportunityRadar: { businessDate: string; marketGate: string; dataH
   "industries": [
     {
       "name": "AI芯片/半导体",
-      "score": 85,
+      "score": 94,
       "tier": "核心主线",
       "operation": "暂不追高",
-      "marketDate": "2026-11-18",
+      "marketDate": "2026-12-16",
       "nextSignal": "美股芯片、费半、AI链成交额、云厂Capex、先进封装和HBM订单",
-      "sourceStatus": "2026年11月18日A股全市场动态重排：东方财富板块行情+新闻催化+资金广度+风险扣分"
+      "sourceStatus": "2026年12月16日A股全市场动态重排：东方财富板块行情+新闻催化+资金广度+风险扣分"
     },
     {
-      "name": "冰洗",
+      "name": "AI服务器/液冷",
+      "score": 77,
+      "tier": "核心主线",
+      "operation": "建议加仓",
+      "marketDate": "2026-12-16",
+      "nextSignal": "服务器订单、液冷招标、云厂Capex、电力配套",
+      "sourceStatus": "2026年12月16日A股全市场动态重排：东方财富板块行情+新闻催化+资金广度+风险扣分"
+    },
+    {
+      "name": "PCB/高速铜连接",
+      "score": 74,
+      "tier": "核心主线",
+      "operation": "继续观察",
+      "marketDate": "2026-12-16",
+      "nextSignal": "交换机订单、PCB毛利率、高速铜连接订单、服务器出货",
+      "sourceStatus": "2026年12月16日A股全市场动态重排：东方财富板块行情+新闻催化+资金广度+风险扣分"
+    },
+    {
+      "name": "光模块/CPO",
+      "score": 72,
+      "tier": "核心主线",
+      "operation": "继续观察",
+      "marketDate": "2026-12-16",
+      "nextSignal": "800G/1.6T订单、云厂资本开支、光模块毛利率",
+      "sourceStatus": "2026年12月16日A股全市场动态重排：东方财富板块行情+新闻催化+资金广度+风险扣分"
+    },
+    {
+      "name": "先进封装",
       "score": 71,
       "tier": "核心主线",
       "operation": "继续观察",
-      "marketDate": "2026-11-17",
+      "marketDate": "2026-12-15",
       "nextSignal": "板块涨跌、上涨家数占比、主力净流入、成交活跃度、新闻催化",
-      "sourceStatus": "2026年11月18日A股全市场动态重排：东方财富板块行情+新闻催化+资金广度+风险扣分"
+      "sourceStatus": "2026年12月16日A股全市场动态重排：东方财富板块行情+新闻催化+资金广度+风险扣分"
     },
     {
       "name": "低空经济/军工",
       "score": 70,
-      "tier": "核心主线",
-      "operation": "继续观察",
-      "marketDate": "2026-11-18",
-      "nextSignal": "适航审批、军工订单、低空商业化、无人机交付",
-      "sourceStatus": "2026年11月18日A股全市场动态重排：东方财富板块行情+新闻催化+资金广度+风险扣分"
-    },
-    {
-      "name": "AI服务器/液冷",
-      "score": 67,
-      "tier": "核心主线",
-      "operation": "继续观察",
-      "marketDate": "2026-11-18",
-      "nextSignal": "服务器订单、液冷招标、云厂Capex、电力配套",
-      "sourceStatus": "2026年11月18日A股全市场动态重排：东方财富板块行情+新闻催化+资金广度+风险扣分"
-    },
-    {
-      "name": "光模块/CPO",
-      "score": 67,
-      "tier": "核心主线",
-      "operation": "继续观察",
-      "marketDate": "2026-11-18",
-      "nextSignal": "800G/1.6T订单、云厂资本开支、光模块毛利率",
-      "sourceStatus": "2026年11月18日A股全市场动态重排：东方财富板块行情+新闻催化+资金广度+风险扣分"
-    },
-    {
-      "name": "通信工程及服务",
-      "score": 67,
       "tier": "候补轮动",
       "operation": "继续观察",
-      "marketDate": "2026-11-17",
-      "nextSignal": "板块涨跌、上涨家数占比、主力净流入、成交活跃度、新闻催化",
-      "sourceStatus": "2026年11月18日A股全市场动态重排：东方财富板块行情+新闻催化+资金广度+风险扣分"
+      "marketDate": "2026-12-16",
+      "nextSignal": "适航审批、军工订单、低空商业化、无人机交付",
+      "sourceStatus": "2026年12月16日A股全市场动态重排：东方财富板块行情+新闻催化+资金广度+风险扣分"
     },
     {
-      "name": "白色家电",
+      "name": "消费电子/AI终端",
       "score": 66,
       "tier": "候补轮动",
       "operation": "继续观察",
-      "marketDate": "2026-11-17",
-      "nextSignal": "板块涨跌、上涨家数占比、主力净流入、成交活跃度、新闻催化",
-      "sourceStatus": "2026年11月18日A股全市场动态重排：东方财富板块行情+新闻催化+资金广度+风险扣分"
+      "marketDate": "2026-12-16",
+      "nextSignal": "AI手机/眼镜销量、苹果链订单、端侧AI渗透率",
+      "sourceStatus": "2026年12月16日A股全市场动态重排：东方财富板块行情+新闻催化+资金广度+风险扣分"
     },
     {
-      "name": "厨房小家电",
+      "name": "券商/金融科技",
       "score": 62,
       "tier": "候补轮动",
       "operation": "观察等待",
-      "marketDate": "2026-11-17",
-      "nextSignal": "板块涨跌、上涨家数占比、主力净流入、成交活跃度、新闻催化",
-      "sourceStatus": "2026年11月18日A股全市场动态重排：东方财富板块行情+新闻催化+资金广度+风险扣分"
+      "marketDate": "2026-12-16",
+      "nextSignal": "A股成交额、两融余额、券商政策、指数放量",
+      "sourceStatus": "2026年12月16日A股全市场动态重排：东方财富板块行情+新闻催化+资金广度+风险扣分"
     },
     {
       "name": "有色金属/资源品",
       "score": 62,
       "tier": "候补轮动",
       "operation": "观察等待",
-      "marketDate": "2026-11-18",
+      "marketDate": "2026-12-16",
       "nextSignal": "铜价、金价、美元指数、实际利率、库存",
-      "sourceStatus": "2026年11月18日A股全市场动态重排：东方财富板块行情+新闻催化+资金广度+风险扣分"
+      "sourceStatus": "2026年12月16日A股全市场动态重排：东方财富板块行情+新闻催化+资金广度+风险扣分"
     },
     {
-      "name": "消费电子/AI终端",
+      "name": "高带宽内存",
       "score": 62,
       "tier": "候补轮动",
       "operation": "观察等待",
-      "marketDate": "2026-11-18",
-      "nextSignal": "AI手机/眼镜销量、苹果链订单、端侧AI渗透率",
-      "sourceStatus": "2026年11月18日A股全市场动态重排：东方财富板块行情+新闻催化+资金广度+风险扣分"
+      "marketDate": "2026-12-15",
+      "nextSignal": "板块涨跌、上涨家数占比、主力净流入、成交活跃度、新闻催化",
+      "sourceStatus": "2026年12月16日A股全市场动态重排：东方财富板块行情+新闻催化+资金广度+风险扣分"
     }
   ],
   "funds": [
@@ -907,254 +907,302 @@ export const opportunityRadar: { businessDate: string; marketGate: string; dataH
       "code": "012733",
       "name": "易方达中证人工智能主题ETF联接A",
       "theme": "AI/半导体",
-      "latestNav": 1.5324,
-      "day": -1.49,
-      "navDate": "2026-11-17",
+      "latestNav": 1.5957,
+      "day": 0.57,
+      "navDate": "2026-12-15",
       "decision": "观察等待"
     },
     {
       "code": "100055",
       "name": "富国全球科技互联网股票(QDII)A",
       "theme": "全球科技互联网",
-      "latestNav": 3.7681,
-      "day": -3.45,
-      "navDate": "2026-11-16",
-      "decision": "暂不加仓"
+      "latestNav": 3.6523,
+      "day": -0.13,
+      "navDate": "2026-12-14",
+      "decision": "观察等待"
     },
     {
       "code": "006751",
       "name": "富国互联科技股票A",
       "theme": "AI/互联网",
-      "latestNav": 3.333,
-      "day": -1.6,
-      "navDate": "2026-11-17",
-      "decision": "暂不加仓"
+      "latestNav": 3.695,
+      "day": 0.92,
+      "navDate": "2026-12-15",
+      "decision": "观察等待"
     },
     {
       "code": "014344",
       "name": "鹏华中证500指数增强A",
       "theme": "A股宽基",
-      "latestNav": 1.2963,
-      "day": -0.35,
-      "navDate": "2026-11-17",
-      "decision": "观察等待"
+      "latestNav": 1.3546,
+      "day": 0.83,
+      "navDate": "2026-12-15",
+      "decision": "继续观察"
     },
     {
       "code": "007818",
       "name": "国泰中证全指通信设备ETF联接C",
       "theme": "通信/设备",
-      "latestNav": 2.1658,
-      "day": -2.06,
-      "navDate": "2026-11-17",
-      "decision": "暂不加仓"
+      "latestNav": 2.3438,
+      "day": 0.68,
+      "navDate": "2026-12-15",
+      "decision": "观察等待"
     },
     {
       "code": "013180",
       "name": "广发国证新能源车电池ETF联接C",
       "theme": "新能源车/电池",
-      "latestNav": 0.5874,
-      "day": -0.32,
-      "navDate": "2026-11-17",
-      "decision": "观察等待"
+      "latestNav": 0.5632,
+      "day": 0.18,
+      "navDate": "2026-12-15",
+      "decision": "继续观察"
     },
     {
       "code": "004432",
       "name": "南方有色金属ETF联接A",
       "theme": "有色金属",
-      "latestNav": 1.3368,
-      "day": -0.01,
-      "navDate": "2026-11-17",
+      "latestNav": 1.3288,
+      "day": -0.22,
+      "navDate": "2026-12-15",
       "decision": "观察等待"
     },
     {
       "code": "519704",
       "name": "交银先进制造混合A",
       "theme": "先进制造",
-      "latestNav": 5.3401,
-      "day": -0.24,
-      "navDate": "2026-11-17",
-      "decision": "观察等待"
+      "latestNav": 5.4828,
+      "day": 0.8,
+      "navDate": "2026-12-15",
+      "decision": "继续观察"
     },
     {
       "code": "018125",
       "name": "永赢先进制造智选混合发起C",
       "theme": "先进制造",
-      "latestNav": 1.8749,
-      "day": -5.93,
-      "navDate": "2026-11-17",
-      "decision": "暂不加仓"
+      "latestNav": 2.1982,
+      "day": 2.59,
+      "navDate": "2026-12-15",
+      "decision": "继续观察"
     },
     {
       "code": "011103",
       "name": "天弘中证光伏产业指数C",
       "theme": "光伏产业",
-      "latestNav": 0.5735,
-      "day": -1.51,
-      "navDate": "2026-11-17",
-      "decision": "暂不加仓"
+      "latestNav": 0.5599,
+      "day": -0.57,
+      "navDate": "2026-12-15",
+      "decision": "观察等待"
     },
     {
       "code": "025856",
       "name": "华夏中证电网设备主题ETF发起式联接A",
       "theme": "电网设备",
-      "latestNav": 0.9521,
-      "day": -0.43,
-      "navDate": "2026-11-17",
+      "latestNav": 0.9624,
+      "day": -0.49,
+      "navDate": "2026-12-15",
       "decision": "观察等待"
     },
     {
       "code": "018896",
       "name": "易方达消费电子ETF联接A",
       "theme": "消费电子",
-      "latestNav": 1.6506,
-      "day": -0.73,
-      "navDate": "2026-11-17",
+      "latestNav": 1.6963,
+      "day": 0.55,
+      "navDate": "2026-12-15",
       "decision": "观察等待"
     }
   ]
 };
 
 export const codedOpportunityRadar: { businessDate: string; marketGate: string; dataHealth: string; executionEngineStatus: string; executionBoundary: string; catalogLabel: string; stocks: Array<{ code: string; name: string; assetType: string; theme: string; researchStatus: string; researchScore: number | null; executionEligible: boolean; executionAction: string | null; dataDate: string | null; dataStatus: string }>; etfs: Array<{ code: string; name: string; assetType: string; theme: string; researchStatus: string; researchScore: number | null; executionEligible: boolean; executionAction: string | null; dataDate: string | null; dataStatus: string }>; relationships: Array<{ stockCodes: string[]; etfCode: string; relationship: string; expressionStrategy: string | null; relationshipStatus: string }> } = {
-  "businessDate": "2026-11-17",
+  "businessDate": "2026-12-15",
   "marketGate": "风险偏高",
   "dataHealth": "绿灯",
   "executionEngineStatus": "未启用",
   "executionBoundary": "执行引擎未启用；候选池仅作研究跟踪，不形成交易动作。",
-  "catalogLabel": "研究排名｜0/20 已验证",
+  "catalogLabel": "研究排名｜15/20 已验证",
   "stocks": [
     {
-      "code": "002230",
-      "name": "科大讯飞",
+      "code": "300502",
+      "name": "新易盛",
       "assetType": "股票",
-      "theme": "AI应用/软件",
-      "researchStatus": "待重试",
+      "theme": "光模块/CPO",
+      "researchStatus": "已验证",
       "executionEligible": false,
       "executionAction": null,
-      "dataDate": "2026-11-18",
-      "dataStatus": "日期不匹配",
-      "researchScore": null
-    },
-    {
-      "code": "601138",
-      "name": "工业富联",
-      "assetType": "股票",
-      "theme": "AI服务器/制造",
-      "researchStatus": "待重试",
-      "executionEligible": false,
-      "executionAction": null,
-      "dataDate": "2026-11-18",
-      "dataStatus": "日期不匹配",
-      "researchScore": null
+      "dataDate": "2026-12-15",
+      "dataStatus": "双源已验证",
+      "researchScore": 9.43
     },
     {
       "code": "300308",
       "name": "中际旭创",
       "assetType": "股票",
       "theme": "光模块/CPO",
-      "researchStatus": "待重试",
+      "researchStatus": "已验证",
       "executionEligible": false,
       "executionAction": null,
-      "dataDate": "2026-11-18",
-      "dataStatus": "日期不匹配",
-      "researchScore": null
-    },
-    {
-      "code": "300502",
-      "name": "新易盛",
-      "assetType": "股票",
-      "theme": "光模块/CPO",
-      "researchStatus": "待重试",
-      "executionEligible": false,
-      "executionAction": null,
-      "dataDate": "2026-11-18",
-      "dataStatus": "日期不匹配",
-      "researchScore": null
+      "dataDate": "2026-12-15",
+      "dataStatus": "双源已验证",
+      "researchScore": 2.96
     },
     {
       "code": "600584",
       "name": "长电科技",
       "assetType": "股票",
       "theme": "先进封装",
-      "researchStatus": "待重试",
+      "researchStatus": "已验证",
       "executionEligible": false,
       "executionAction": null,
-      "dataDate": "2026-11-18",
-      "dataStatus": "日期不匹配",
-      "researchScore": null
-    },
-    {
-      "code": "000977",
-      "name": "浪潮信息",
-      "assetType": "股票",
-      "theme": "AI服务器/液冷",
-      "researchStatus": "待重试",
-      "executionEligible": false,
-      "executionAction": null,
-      "dataDate": "2026-11-18",
-      "dataStatus": "日期不匹配",
-      "researchScore": null
+      "dataDate": "2026-12-15",
+      "dataStatus": "双源已验证",
+      "researchScore": 2.29
     },
     {
       "code": "002463",
       "name": "沪电股份",
       "assetType": "股票",
       "theme": "PCB/高速铜连接",
-      "researchStatus": "待重试",
+      "researchStatus": "已验证",
       "executionEligible": false,
       "executionAction": null,
-      "dataDate": "2026-11-18",
-      "dataStatus": "日期不匹配",
-      "researchScore": null
-    },
-    {
-      "code": "002475",
-      "name": "立讯精密",
-      "assetType": "股票",
-      "theme": "消费电子/连接器",
-      "researchStatus": "待重试",
-      "executionEligible": false,
-      "executionAction": null,
-      "dataDate": "2026-11-18",
-      "dataStatus": "日期不匹配",
-      "researchScore": null
-    },
-    {
-      "code": "603986",
-      "name": "兆易创新",
-      "assetType": "股票",
-      "theme": "存储/半导体",
-      "researchStatus": "待重试",
-      "executionEligible": false,
-      "executionAction": null,
-      "dataDate": "2026-11-18",
-      "dataStatus": "日期不匹配",
-      "researchScore": null
+      "dataDate": "2026-12-15",
+      "dataStatus": "双源已验证",
+      "researchScore": 1.56
     },
     {
       "code": "688041",
       "name": "海光信息",
       "assetType": "股票",
       "theme": "AI芯片/国产算力",
-      "researchStatus": "待重试",
+      "researchStatus": "已验证",
       "executionEligible": false,
       "executionAction": null,
-      "dataDate": "2026-11-18",
-      "dataStatus": "日期不匹配",
-      "researchScore": null
+      "dataDate": "2026-12-15",
+      "dataStatus": "双源已验证",
+      "researchScore": 1.26
+    },
+    {
+      "code": "603986",
+      "name": "兆易创新",
+      "assetType": "股票",
+      "theme": "存储/半导体",
+      "researchStatus": "已验证",
+      "executionEligible": false,
+      "executionAction": null,
+      "dataDate": "2026-12-15",
+      "dataStatus": "双源已验证",
+      "researchScore": 1.12
+    },
+    {
+      "code": "601138",
+      "name": "工业富联",
+      "assetType": "股票",
+      "theme": "AI服务器/制造",
+      "researchStatus": "已验证",
+      "executionEligible": false,
+      "executionAction": null,
+      "dataDate": "2026-12-15",
+      "dataStatus": "双源已验证",
+      "researchScore": -0.13
+    },
+    {
+      "code": "002475",
+      "name": "立讯精密",
+      "assetType": "股票",
+      "theme": "消费电子/连接器",
+      "researchStatus": "已验证",
+      "executionEligible": false,
+      "executionAction": null,
+      "dataDate": "2026-12-15",
+      "dataStatus": "双源已验证",
+      "researchScore": -2.59
+    },
+    {
+      "code": "002230",
+      "name": "科大讯飞",
+      "assetType": "股票",
+      "theme": "AI应用/软件",
+      "researchStatus": "已验证",
+      "executionEligible": false,
+      "executionAction": null,
+      "dataDate": "2026-12-15",
+      "dataStatus": "双源已验证",
+      "researchScore": -2.96
+    },
+    {
+      "code": "000977",
+      "name": "浪潮信息",
+      "assetType": "股票",
+      "theme": "AI服务器/液冷",
+      "researchStatus": "已验证",
+      "executionEligible": false,
+      "executionAction": null,
+      "dataDate": "2026-12-15",
+      "dataStatus": "双源已验证",
+      "researchScore": -4.22
     }
   ],
   "etfs": [
+    {
+      "code": "588000",
+      "name": "科创50ETF",
+      "assetType": "ETF",
+      "theme": "AI/半导体",
+      "researchStatus": "已验证",
+      "executionEligible": false,
+      "executionAction": null,
+      "dataDate": "2026-12-15",
+      "dataStatus": "双源已验证",
+      "researchScore": 3.84
+    },
+    {
+      "code": "515880",
+      "name": "通信ETF",
+      "assetType": "ETF",
+      "theme": "通信/设备",
+      "researchStatus": "已验证",
+      "executionEligible": false,
+      "executionAction": null,
+      "dataDate": "2026-12-15",
+      "dataStatus": "双源已验证",
+      "researchScore": 3.71
+    },
+    {
+      "code": "512760",
+      "name": "芯片ETF",
+      "assetType": "ETF",
+      "theme": "半导体",
+      "researchStatus": "已验证",
+      "executionEligible": false,
+      "executionAction": null,
+      "dataDate": "2026-12-15",
+      "dataStatus": "双源已验证",
+      "researchScore": 2.48
+    },
+    {
+      "code": "515220",
+      "name": "煤炭ETF",
+      "assetType": "ETF",
+      "theme": "煤炭",
+      "researchStatus": "已验证",
+      "executionEligible": false,
+      "executionAction": null,
+      "dataDate": "2026-12-15",
+      "dataStatus": "双源已验证",
+      "researchScore": 2.03
+    },
     {
       "code": "512720",
       "name": "计算机ETF",
       "assetType": "ETF",
       "theme": "计算机/软件",
-      "researchStatus": "待重试",
+      "researchStatus": "已验证",
       "executionEligible": false,
       "executionAction": null,
-      "dataDate": "2026-11-18",
-      "dataStatus": "日期不匹配",
-      "researchScore": null
+      "dataDate": "2026-12-15",
+      "dataStatus": "双源已验证",
+      "researchScore": -0.14
     },
     {
       "code": "516010",
@@ -1181,30 +1229,6 @@ export const codedOpportunityRadar: { businessDate: string; marketGate: string; 
       "researchScore": null
     },
     {
-      "code": "515220",
-      "name": "煤炭ETF",
-      "assetType": "ETF",
-      "theme": "煤炭",
-      "researchStatus": "待重试",
-      "executionEligible": false,
-      "executionAction": null,
-      "dataDate": "2026-11-18",
-      "dataStatus": "日期不匹配",
-      "researchScore": null
-    },
-    {
-      "code": "515880",
-      "name": "通信ETF",
-      "assetType": "ETF",
-      "theme": "通信/设备",
-      "researchStatus": "待重试",
-      "executionEligible": false,
-      "executionAction": null,
-      "dataDate": "2026-11-18",
-      "dataStatus": "日期不匹配",
-      "researchScore": null
-    },
-    {
       "code": "562500",
       "name": "机器人ETF",
       "assetType": "ETF",
@@ -1217,18 +1241,6 @@ export const codedOpportunityRadar: { businessDate: string; marketGate: string; 
       "researchScore": null
     },
     {
-      "code": "588000",
-      "name": "科创50ETF",
-      "assetType": "ETF",
-      "theme": "AI/半导体",
-      "researchStatus": "待重试",
-      "executionEligible": false,
-      "executionAction": null,
-      "dataDate": "2026-11-18",
-      "dataStatus": "日期不匹配",
-      "researchScore": null
-    },
-    {
       "code": "516960",
       "name": "机械ETF",
       "assetType": "ETF",
@@ -1238,18 +1250,6 @@ export const codedOpportunityRadar: { businessDate: string; marketGate: string; 
       "executionAction": null,
       "dataDate": null,
       "dataStatus": "待获取双源行情",
-      "researchScore": null
-    },
-    {
-      "code": "512760",
-      "name": "芯片ETF",
-      "assetType": "ETF",
-      "theme": "半导体",
-      "researchStatus": "待重试",
-      "executionEligible": false,
-      "executionAction": null,
-      "dataDate": "2026-11-18",
-      "dataStatus": "日期不匹配",
       "researchScore": null
     },
     {
